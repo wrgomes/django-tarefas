@@ -1,0 +1,13 @@
+# Arquivos do sistema e Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+env/
+
+# Banco de dados (Opcional: se quiser salvar suas tarefas, remova esta linha)
+db.sqlite3
+
+# Arquivos de IDE
+.vscode/
+.idea/
